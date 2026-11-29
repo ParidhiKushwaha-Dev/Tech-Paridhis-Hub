@@ -38,15 +38,89 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     },
     "alumniOf": {
       "@type": "EducationalOrganization",
-      "name": "Computer Science Engineering Graduate"
-    }
+    "name": "Shri Ram Institute of Science and Technology (SRIST), Jabalpur"
   },
   "sameAs": [
     "https://github.com/ParidhiKushwaha-Dev",
-    "https://www.instagram.com/techparidhihub/"
+        "https://www.linkedin.com/in/paridhi-kushwaha-b521932b3",
+        "https://www.instagram.com/techparidhishub26/",
+        "https://www.youtube.com/channel/UCVh-FmQGP2Uk4IbUIPskbSQ"
   ]
 }
 </script>
+<style>
+    /* Subtle Motion & Portfolio Cards on About Page */
+.reveal-item {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal-item.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.vision-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.vision-card:hover {
+    transform: translateY(-3px);
+}
+
+.experience-list {
+    display: grid;
+    gap: 16px;
+}
+
+.exp-item {
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.exp-item:hover {
+    transform: translateX(4px);
+    border-color: rgba(255, 255, 255, 0.28);
+}
+
+.exp-item h3 span {
+    font-weight: 400;
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+.capability-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.cap-box {
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.25s ease;
+}
+
+.cap-box:hover {
+    transform: translateY(-3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal-item,
+    .vision-card,
+    .exp-item,
+    .cap-box {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+}
+</style>
 </head>
 <body class="about-page">
     <!-- Google Tag Manager (noscript) -->
@@ -76,15 +150,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <main class="vision-container">
         <div class="vision-header">
-            <h1>My Vision</h1>
-            <p>Bridging the gap between Tier-3 dreams and Industry reality.</p>
+            <h1>About &amp; Vision</h1>
+            <p>Bridging the gap between Tier-3 dreams and industry reality—through structured CS learning, SEO, and practical content.</p>
         </div>
 
         <section class="vision-card">
             <h2>The "Why" Behind Tech Paridhi's Hub</h2>
             <div class="card-content">
-                <p>As a CSE graduate, I realized that the gap between a Tier-3 college curriculum and industry demands is huge. Many talented students lose out simply because they don't have the right map.</p>
-                <p>Tech Paridhi's Hub is my commitment to bridging that gap through structured research, practical roadmaps, and zero-nonsense guidance.</p>
+                <p>As a B.Tech CSE graduate from Jabalpur (SRIST, CGPA: 7.08), I realized that the gap between college curriculum and real-world industry expectations can feel overwhelming. Many capable students miss out simply because they lack a clear, structured roadmap.</p>
+                <p>Tech Paridhi's Hub brings together clear technical explanations, SEO &amp; digital growth insights, and researched resources without unnecessary fluff.</p>
             </div>
             
             <div class="hinglish-note-box">
@@ -92,29 +166,62 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
         </section>
 
-        <section class="vision-card">
-            <h2>Verified Expertise</h2>
-            <p style="color: var(--text-dim); margin-bottom: 20px;">Built on a foundation of continuous learning and industry experience.</p>
-            <ul class="cert-list">
+        <section class="vision-card reveal-item">
+            <h2>Experience &amp; Work Highlights</h2>
+            <div class="experience-list">
+                <article class="exp-item">
+                    <h3>Freelance SEO Executive &amp; Content Creator <span>(Jan 2026 – Present)</span></h3>
+                    <p>Supporting local clients with off-page SEO, link building, and basic social media visibility, while scripting and optimizing short-form and long-form educational content for Tech Paridhi's Hub across YouTube and Instagram.</p>
+                </article>
+
+
+                <article class="exp-item">
+                    <h3>SEO Intern — Digi Atulya <span>(Sep 2025 – Dec 2025 | Jabalpur - WFO)</span></h3>
+                    <p>Executed off-page link building and local business directory submissions to support search visibility, assisted with on-page SEO tasks, and handled basic WordPress updates.</p>
+                </article>
+                <article class="exp-item">
+                    <h3>Tech Paridhi's Hub — Web &amp; Content Ecosystem</h3>
+                    <p>Built and maintained a crawl-friendly HTML, CSS, and JavaScript web hub paired with educational videos, study notes, and technical SEO verification (clean <code>robots.txt</code> and AI crawler accessibility).</p>
+                </article>
+            </div>
+        </section>
+
+            <section class="vision-card reveal-item">
+            <h2>Core Capabilities &amp; Certifications</h2>
+            <div class="capability-grid">
+                <div class="cap-box">
+                    <h3>SEO &amp; Analytics</h3>
+                    <p>On-Page, Off-Page &amp; Technical SEO, Link Building, Directory Submissions, Google Analytics, Semrush</p>
+                </div>
+                <div class="cap-box">
+                    <h3>Content &amp; Social</h3>
+                    <p>Content Strategy &amp; Scripting, YouTube &amp; Instagram Management, Clipchamp, AI Workflows</p>
+                </div>
+                <div class="cap-box">
+                    <h3>Web &amp; Programming</h3>
+                    <p>HTML5, CSS3, JavaScript, Python, WordPress, GitHub &bull; B.Tech CSE (SRIST)</p>
+                </div>
+            </div>
+                    <ul class="cert-list">
                 <li>
                     <span class="cert-icon">🚀</span>
                     <div>
-                        <h3><strong>SEO Authority:</strong></h3>
-                        <span>HubSpot Academy Certified & Internship </span>
+                        <h3>SEO &amp; AI Search</h3>
+                        <span>Technical SEO &amp; AI Search Essentials (Semrush) &bull; SEO Certified (HubSpot) &bull; 1-Month SEO Mastery (Digi Atulya)</span>
                     </div>
                 </li>
                 <li>
                     <span class="cert-icon">📊</span>
                     <div>
-                        <h3><strong>Data Analytics:</strong></h3>
-                        <span>Advanced Google Analytics Certification.</span>
+                        <h3>Analytics</h3>
+                        <span>Google Analytics Certification (Google)</span>
                     </div>
                 </li>
                 <li>
                     <span class="cert-icon">🛡️</span>
                     <div>
-                        <h3><strong>Security:</strong></h3>
-                        <span>Cisco Cybersecurity Essentials.</span>
+                        <h3>Security</h3>
+                        <span>Cybersecurity Certification (Cisco)</span>
                     </div>
                 </li>
             </ul>
@@ -163,6 +270,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <p>&copy; 2026 Tech Paridhi's Hub. Built for the future, by a CSE insider. ✨</p>
         </div>
     </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const items = document.querySelectorAll(".reveal-item");
+            if (!("IntersectionObserver" in window)) {
+                items.forEach(el => el.classList.add("is-visible"));
+                return;
+            }
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+            items.forEach(el => observer.observe(el));
+        });
+    </script>
 
 </body>
 </html>

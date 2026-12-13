@@ -194,101 +194,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         padding: 40px 0;
     }
 
-    /* Subscribe popup */
-    .sub-overlay {
-        position: fixed;
-        inset: 0;
-        background: rgba(5, 0, 12, 0.8);
-        backdrop-filter: blur(6px);
-        display: none;
-        align-items: center;
-        justify-content: center;
-        padding: 20px;
-        z-index: 2000;
-    }
-    .sub-overlay.show { display: flex; }
-
-    .sub-modal {
-        background: #1e1132;
-        border: 1px solid var(--primary);
-        border-radius: 24px;
-        padding: 38px 30px;
-        max-width: 440px;
-        width: 100%;
-        text-align: center;
-        position: relative;
-        box-shadow: 0 25px 60px rgba(168, 85, 247, 0.25);
-    }
-    .sub-close {
-        position: absolute;
-        top: 14px;
-        right: 18px;
-        background: none;
-        border: none;
-        color: var(--text-dim);
-        font-size: 1.6rem;
-        cursor: pointer;
-    }
-    .sub-close:hover { color: #fff; }
-    .sub-emoji { font-size: 2.8rem; margin-bottom: 10px; }
-    .sub-modal h3 { font-size: 1.5rem; margin-bottom: 10px; }
-    .sub-modal p {
-        color: #cbd5e1;
-        margin-bottom: 22px;
-        font-size: 0.98rem;
-    }
-    .sub-topic {
-        color: var(--primary);
-        font-weight: 600;
-    }
-    .sub-btn {
-        display: block;
-        width: 100%;
-        background: #ff0033;
-        color: #fff;
-        text-decoration: none;
-        padding: 14px;
-        border-radius: 12px;
-        font-weight: 700;
-        font-size: 1rem;
-        margin-bottom: 14px;
-        transition: 0.3s;
-    }
-    .sub-btn:hover {
-        transform: translateY(-3px);
-        box-shadow: 0 10px 20px rgba(255, 0, 51, 0.3);
-    }
-    .sub-btn.done {
-        background: #3b2a52;
-        pointer-events: none;
-    }
-    .final-dl {
-        display: block;
-        width: 100%;
-        padding: 14px;
-        border-radius: 12px;
-        border: 1px solid var(--border);
-        background: transparent;
-        color: var(--text-dim);
-        font-family: inherit;
-        font-size: 1rem;
-        font-weight: 600;
-        cursor: not-allowed;
-        text-decoration: none;
-    }
-    .final-dl.ready {
-        background: var(--primary);
-        border-color: var(--primary);
-        color: #fff;
-        cursor: pointer;
-    }
-    .final-dl.ready:hover { background: var(--primary-hover); }
-    .sub-hint {
-        margin-top: 12px;
-        font-size: 0.8rem;
-        color: var(--text-dim);
-    }
-
     @media (max-width: 768px) {
         .notes-hero { padding: 60px 5% 40px; }
         .subject-grid { grid-template-columns: 1fr; }
@@ -329,8 +234,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <div class="notes-steps">
         <span>1️⃣ Choose a Subject</span>
-        <span>2️⃣ Subscribe to the Channel</span>
-        <span>3️⃣ Download PDF Notes</span>
+        <span>2️⃣ Download PDF Notes</span>
     </div>
 
     <input type="search" id="notesSearch" class="notes-search" placeholder="🔍 Search by topic or subject (e.g., Arrays, Normalization, Deadlock, OSI)" aria-label="Search notes">
@@ -353,20 +257,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <strong>Subjects Covered:</strong> Data Structures &amp; Algorithms (DSA), Operating System (OS), Database Management System (DBMS), Computer Networks (CN), and Computer Organization &amp; Architecture (COA).
     </p>
 </section>
-
-    <!-- Subscribe popup -->
-    <div class="sub-overlay" id="subOverlay" role="dialog" aria-modal="true" aria-labelledby="subTitle">
-        <div class="sub-modal">
-            <button class="sub-close" id="subClose" aria-label="Close">&times;</button>
-            <div class="sub-emoji">🔒</div>
-            <h3 id="subTitle">Pehle Subscribe Karo!</h3>
-            <p><span class="sub-topic" id="subTopic"></span> ke notes free hain, bas hamare YouTube channel ko subscribe karna hai. 💜</p>
-
-            <a href="#" target="_blank" rel="noopener noreferrer" class="sub-btn" id="subBtn">▶ Subscribe on YouTube</a>
-            <button type="button" class="final-dl" id="finalDl" disabled>🔒 >⬇ Download Notes</a>
-            <p class="sub-hint" id="subHint">Subscribe button dabao, phir download unlock hoga.</p>
-        </div>
-    </div>
 
     <footer class="main-footer">
         <div class="footer-container">
@@ -418,8 +308,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
    file: PDF ka path (jaise "notes/dsa-arrays.pdf") ya Google Drive link
    file khali ("") chhodoge to button "Coming Soon" dikhayega
    ===================================================== */
-const YOUTUBE_CHANNEL = "https://www.youtube.com/@techparidhishub?sub_confirmation=1";
-
 const SUBJECTS = [
     {
         icon: "🧮",
@@ -439,7 +327,7 @@ const SUBJECTS = [
         name: "Operating System",
         desc: "OS notes PDF for semester exams, viva prep, and core concepts",
         topics: [
-            { title: "Introduction to Operating System", type: "PDF", file: "OS - Introduction to Operating System.pdf" },
+            { title: "Introduction to Operating System", type: "PDF", file: "notes/os-introduction.pdf" },
             { title: "Process & Threads",              type: "PDF", file: "" },
             { title: "CPU Scheduling Algorithms",      type: "PDF", file: "" },
             { title: "Deadlock & Banker's Algorithm",  type: "PDF", file: "" },
@@ -481,13 +369,6 @@ const SUBJECTS = [
 
 /* ================= Code (iske niche badalne ki zarurat nahi) ================= */
 const grid = document.getElementById("subjectGrid");
-const overlay = document.getElementById("subOverlay");
-const subTopic = document.getElementById("subTopic");
-const subBtn = document.getElementById("subBtn");
-const finalDl = document.getElementById("finalDl");
-const subHint = document.getElementById("subHint");
-let timer = null;
-let currentTopic = null;
 
 function esc(s) {
     return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -516,6 +397,18 @@ function render() {
         </div>`).join("");
 }
 
+/* Same-site PDF seedha download, Drive/external link naye tab me */
+function startDownload(file) {
+    const a = document.createElement("a");
+    a.href = file;
+    const external = /^https?:\/\//i.test(file) && new URL(file, location.href).origin !== location.origin;
+    if (external) { a.target = "_blank"; a.rel = "noopener noreferrer"; }
+    else { a.setAttribute("download", ""); }
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+}
+
 grid.addEventListener("click", e => {
     const head = e.target.closest(".subject-head");
     if (head) {
@@ -526,69 +419,13 @@ grid.addEventListener("click", e => {
     }
     const btn = e.target.closest(".dl-btn:not([disabled])");
     if (btn) {
-        const s = SUBJECTS[btn.dataset.s];
-        openPopup(s, s.topics[btn.dataset.t]);
+        const subject = SUBJECTS[btn.dataset.s];
+        const topic = subject.topics[btn.dataset.t];
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: "notes_download", notes_topic: subject.name + " - " + topic.title });
+        startDownload(topic.file);
     }
 });
-
-function openPopup(subject, topic) {
-    currentTopic = topic;
-    subTopic.textContent = subject.name + ": " + topic.title;
-    subBtn.href = YOUTUBE_CHANNEL;
-    subBtn.classList.remove("done");
-    subBtn.textContent = "▶ Subscribe on YouTube";
-    resetDownload("Subscribe button dabao, phir download unlock hoga.");
-    overlay.classList.add("show");
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ event: "notes_download_click", notes_topic: subject.name + " - " + topic.title });
-}
-
-function resetDownload(msg) {
-    clearInterval(timer);
-    finalDl.classList.remove("ready");
-    finalDl.setAttribute("aria-disabled", "true");
-    finalDl.removeAttribute("download");
-    finalDl.href = "#";
-    finalDl.textContent = "⬇ Download Notes";
-    subHint.textContent = msg;
-}
-
-subBtn.addEventListener("click", () => {
-    if (subBtn.classList.contains("done")) return;
-    subBtn.classList.add("done");
-    let left = UNLOCK_SECONDS;
-    subBtn.textContent = "✔ Channel khul gaya";
-    finalDl.textContent = "Unlocking in " + left + "s...";
-    subHint.textContent = "Channel me Subscribe dabao aur wapas aao 😊";
-    timer = setInterval(() => {
-        left--;
-        if (left > 0) {
-            finalDl.textContent = "Unlocking in " + left + "s...";
-        } else {
-            clearInterval(timer);
-            finalDl.classList.add("ready");
-            finalDl.setAttribute("aria-disabled", "false");
-            finalDl.href = currentTopic.file;
-            finalDl.setAttribute("download", "");
-            finalDl.textContent = "⬇ Download Notes";
-            subHint.textContent = "Thank you for subscribing! 💜";
-            window.dataLayer = window.dataLayer || [];
-            window.dataLayer.push({ event: "notes_unlocked", notes_topic: currentTopic.title });
-        }
-    }, 1000);
-});
-
-finalDl.addEventListener("click", e => {
-    if (!finalDl.classList.contains("ready")) e.preventDefault();
-});
-
-function closePopup() {
-    overlay.classList.remove("show");
-    clearInterval(timer);
-}
-document.getElementById("subClose").addEventListener("click", closePopup);
-overlay.addEventListener("click", e => { if (e.target === overlay) closePopup(); });
-document.addEventListener("keydown", e => { if (e.key === "Escape") closePopup(); });
 
 /* Search */
 document.getElementById("notesSearch").addEventListener("input", e => {

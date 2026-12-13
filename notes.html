@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MJ3Z5SLR');</script>
+<!-- End Google Tag Manager -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free CSE Notes: DSA, OS, DBMS PDF Download | Tech Paridhi's Hub</title>
+    <link rel="canonical" href="https://tech-paridhis-hub.vercel.app/notes.html"/>
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="description" content="Download free CSE notes for DSA, OS, DBMS and more. Simple, exam-ready PDF notes for Tier-3 engineering students by Tech Paridhi's Hub.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+    .notes-hero {
+        text-align: center;
+        padding: 90px 5% 50px;
+        background: radial-gradient(circle at top, rgba(168, 85, 247, 0.12) 0%, transparent 70%);
+    }
+    .notes-hero h1 {
+        font-size: clamp(2.2rem, 5vw, 3.5rem);
+        line-height: 1.15;
+        margin-bottom: 18px;
+        font-weight: 700;
+    }
+    .notes-hero h1 span { color: var(--primary); }
+    .notes-hero p {
+        color: rgb(233, 222, 222);
+        font-size: 1.1rem;
+        max-width: 680px;
+        margin: 0 auto 30px;
+    }
+
+    .notes-steps {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 30px;
+    }
+    .notes-steps span {
+        background: rgba(168, 85, 247, 0.08);
+        border: 1px solid rgba(168, 85, 247, 0.3);
+        padding: 8px 18px;
+        border-radius: 50px;
+        font-size: 0.9rem;
+        color: #e2e8f0;
+    }
+
+    .notes-search {
+        width: 100%;
+        max-width: 460px;
+        padding: 14px 20px;
+        border-radius: 12px;
+        border: 1px solid var(--border);
+        background: #1a0b2e;
+        color: #fff;
+        font-family: inherit;
+        font-size: 1rem;
+        outline: none;
+        transition: 0.3s;
+    }
+    .notes-search:focus { border-color: var(--primary); }
+
+    .notes-wrap {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 20px 5% 60px;
+    }
+
+    .subject-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 25px;
+        align-items: start;
+    }
+
+    .subject-card {
+        background: #1e1132;
+        border: 1px solid rgba(168, 85, 247, 0.15);
+        border-radius: 24px;
+        overflow: hidden;
+        transition: 0.3s ease;
+    }
+    .subject-card:hover,
+    .subject-card.open {
+        border-color: var(--primary);
+        box-shadow: 0 15px 35px rgba(168, 85, 247, 0.15);
+    }
+
+    .subject-head {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 26px;
+        background: none;
+        border: none;
+        color: #fff;
+        font-family: inherit;
+        text-align: left;
+        cursor: pointer;
+    }
+    .subject-icon {
+        font-size: 2.2rem;
+        flex-shrink: 0;
+    }
+    .subject-info { flex: 1; }
+    .subject-info h2 {
+        font-size: 1.35rem;
+        margin-bottom: 4px;
+    }
+    .subject-info p {
+        color: var(--text-dim);
+        font-size: 0.9rem;
+    }
+    .subject-arrow {
+        color: var(--primary);
+        font-size: 0.9rem;
+        transition: transform 0.3s ease;
+    }
+    .subject-card.open .subject-arrow { transform: rotate(180deg); }
+
+    .topic-list {
+        display: none;
+        list-style: none;
+        padding: 0 20px 22px;
+    }
+    .subject-card.open .topic-list { display: block; }
+
+    .topic-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 14px 16px;
+        margin-bottom: 10px;
+        background: rgba(255, 255, 255, 0.04);
+        border-radius: 14px;
+        border: 1px solid transparent;
+        transition: 0.3s;
+    }
+    .topic-item:hover {
+        border-color: rgba(168, 85, 247, 0.4);
+        background: rgba(168, 85, 247, 0.07);
+    }
+    .topic-name {
+        font-weight: 500;
+        font-size: 0.98rem;
+    }
+    .topic-meta {
+        display: block;
+        color: var(--text-dim);
+        font-size: 0.78rem;
+        font-weight: 300;
+    }
+
+    .dl-btn {
+        flex-shrink: 0;
+        background: var(--primary);
+        color: #fff;
+        border: none;
+        padding: 9px 18px;
+        border-radius: 10px;
+        font-family: inherit;
+        font-size: 0.88rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .dl-btn:hover {
+        background: var(--primary-hover);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 16px rgba(168, 85, 247, 0.3);
+    }
+    .dl-btn[disabled] {
+        background: #3b2a52;
+        color: var(--text-dim);
+        cursor: not-allowed;
+        transform: none;
+        box-shadow: none;
+    }
+
+    .no-results {
+        display: none;
+        text-align: center;
+        color: var(--text-dim);
+        padding: 40px 0;
+    }
+
+    /* Subscribe popup */
+    .sub-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(5, 0, 12, 0.8);
+        backdrop-filter: blur(6px);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        z-index: 2000;
+    }
+    .sub-overlay.show { display: flex; }
+
+    .sub-modal {
+        background: #1e1132;
+        border: 1px solid var(--primary);
+        border-radius: 24px;
+        padding: 38px 30px;
+        max-width: 440px;
+        width: 100%;
+        text-align: center;
+        position: relative;
+        box-shadow: 0 25px 60px rgba(168, 85, 247, 0.25);
+    }
+    .sub-close {
+        position: absolute;
+        top: 14px;
+        right: 18px;
+        background: none;
+        border: none;
+        color: var(--text-dim);
+        font-size: 1.6rem;
+        cursor: pointer;
+    }
+    .sub-close:hover { color: #fff; }
+    .sub-emoji { font-size: 2.8rem; margin-bottom: 10px; }
+    .sub-modal h3 { font-size: 1.5rem; margin-bottom: 10px; }
+    .sub-modal p {
+        color: #cbd5e1;
+        margin-bottom: 22px;
+        font-size: 0.98rem;
+    }
+    .sub-topic {
+        color: var(--primary);
+        font-weight: 600;
+    }
+    .sub-btn {
+        display: block;
+        width: 100%;
+        background: #ff0033;
+        color: #fff;
+        text-decoration: none;
+        padding: 14px;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 1rem;
+        margin-bottom: 14px;
+        transition: 0.3s;
+    }
+    .sub-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(255, 0, 51, 0.3);
+    }
+    .sub-btn.done {
+        background: #3b2a52;
+        pointer-events: none;
+    }
+    .final-dl {
+        display: block;
+        width: 100%;
+        padding: 14px;
+        border-radius: 12px;
+        border: 1px solid var(--border);
+        background: transparent;
+        color: var(--text-dim);
+        font-family: inherit;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: not-allowed;
+        text-decoration: none;
+    }
+    .final-dl.ready {
+        background: var(--primary);
+        border-color: var(--primary);
+        color: #fff;
+        cursor: pointer;
+    }
+    .final-dl.ready:hover { background: var(--primary-hover); }
+    .sub-hint {
+        margin-top: 12px;
+        font-size: 0.8rem;
+        color: var(--text-dim);
+    }
+
+    @media (max-width: 768px) {
+        .notes-hero { padding: 60px 5% 40px; }
+        .subject-grid { grid-template-columns: 1fr; }
+        .topic-item { flex-wrap: wrap; }
+    }
+</style>
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MJ3Z5SLR"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+    <nav class="navbar">
+        <div class="logo">
+    <a href="/" class="logo-text-link" style="display: flex; align-items: center; gap: 12px;">
+        <img src="tech-paridhis-hub-logo.png" alt="Tech Paridhi's Hub Logo" class="circle-logo">
+        <span>Tech Paridhi's Hub</span>
+    </a>
+</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">My Vision</a></li>
+            <li><a href="roadmap.html">Roadmap</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="toolbox.html">Tools</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="notes.html" class="active">Notes</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="contact.html">Connect</a></li>
+        </ul>
+    </nav>
+
+    <header class="notes-hero">
+        <div class="badge">📚 Free Exam-Ready Notes</div>
+        <h1>Kal paper hai? <br><span>Notes yahan hain!</span></h1>
+        <p>Simple language me banaye hue CSE notes: DSA, OS, DBMS aur bahut kuch. Subject chuno, topic dhundo aur download karo.</p>
+
+        <div class="notes-steps">
+            <span>1️⃣ Subject chuno</span>
+            <span>2️⃣ Channel subscribe karo</span>
+            <span>3️⃣ Notes download karo</span>
+        </div>
+
+        <input type="search" id="notesSearch" class="notes-search" placeholder="🔍 Topic ya subject search karo (jaise Arrays, Normalization)" aria-label="Search notes">
+    </header>
+
+    <main class="notes-wrap">
+        <div class="subject-grid" id="subjectGrid"></div>
+        <p class="no-results" id="noResults">Koi topic nahi mila 😕 Kuch aur search karke dekho!</p>
+
+        <div class="hinglish-quote">
+            <blockquote>"Raat ko khud ko budhu banane se acha hai, abhi notes download kar lo." 😌</blockquote>
+        </div>
+    </main>
+
+    <!-- Subscribe popup -->
+    <div class="sub-overlay" id="subOverlay" role="dialog" aria-modal="true" aria-labelledby="subTitle">
+        <div class="sub-modal">
+            <button class="sub-close" id="subClose" aria-label="Close">&times;</button>
+            <div class="sub-emoji">🔒</div>
+            <h3 id="subTitle">Pehle Subscribe Karo!</h3>
+            <p><span class="sub-topic" id="subTopic"></span> ke notes free hain, bas hamare YouTube channel ko subscribe karna hai. 💜</p>
+
+            <a href="#" target="_blank" rel="noopener noreferrer" class="sub-btn" id="subBtn">▶ Subscribe on YouTube</a>
+            <a href="#" class="final-dl" id="finalDl" aria-disabled="true">⬇ Download Notes</a>
+            <p class="sub-hint" id="subHint">Subscribe button dabao, phir download unlock hoga.</p>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+    <a href="/" class="logo-text-link" style="display: flex; align-items: center; gap: 12px;">
+        <img src="tech-paridhis-hub-logo.png" alt="Tech Paridhi's Hub Logo" class="circle-logo">
+        <span>Tech Paridhi's Hub</span>
+    </a>
+</div>
+                <p class="footer-owner">Resources Curated with ❤️ by <span>Paridhi Kushwaha</span></p><br>
+                <p>Empowering Tier-3 CSE students with researched roadmaps and zero-nonsense career guidance.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="roadmap.html">Roadmap</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="toolbox.html">Tools</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="notes.html">Notes</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="about.html">My Vision</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Get in Touch</h4>
+                <p>For collaboration or queries:</p>
+                <a href="mailto:techparidhihub@gmail.com" class="email-link">techparidhihub@gmail.com</a>
+                <div class="social-icons">
+    <a href="https://github.com/ParidhiKushwaha-Dev" target="_blank" rel="noopener noreferrer">GitHub</a> |
+<a href="https://www.instagram.com/techparidhishub26?utm_source=ig_web_button_share_sheet&xtok=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer nofollow">Instagram</a> |
+<a href="https://youtube.com/@techparidhishub?si=fAfAch3v0mlV1SNF" target="_blank" rel="noopener noreferrer nofollow">Youtube</a>
+</div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Tech Paridhi's Hub. Built for the future, by a CSE insider. ✨</p>
+        </div>
+    </footer>
+
+<script>
+/* =====================================================
+   NOTES DATA: yahan se subjects/topics add ya badlo
+   file: PDF ka path (jaise "notes/dsa-arrays.pdf") ya Google Drive link
+   file khali ("") chhodoge to button "Coming Soon" dikhayega
+   ===================================================== */
+const YOUTUBE_CHANNEL = "https://www.youtube.com/@techparidhishub?sub_confirmation=1";
+const UNLOCK_SECONDS = 8;
+
+const SUBJECTS = [
+    {
+        icon: "🧮", name: "DSA", desc: "Data Structures & Algorithms",
+        topics: [
+            { title: "Arrays & Strings",   type: "PDF", file: "notes/dsa-arrays.pdf" },
+            { title: "Linked List",        type: "PDF", file: "" },
+            { title: "Stack & Queue",      type: "PDF", file: "" },
+            { title: "Trees",              type: "PDF", file: "" },
+            { title: "Graphs",             type: "PDF", file: "" },
+            { title: "Dynamic Programming", type: "PDF", file: "" }
+        ]
+    },
+    {
+        icon: "🖥️", name: "Operating System", desc: "OS concepts for exams & interviews",
+        topics: [
+            { title: "Introduction to Operating System", type: "PDF", file: "notes/os-introduction.pdf" },
+            { title: "Process & Threads",  type: "PDF", file: "notes/c:\Users\Dell\Downloads\os-notes\Types of Operating System — Batch Operating System.pdf" },
+            { title: "CPU Scheduling",     type: "PDF", file: "" },
+            { title: "Deadlock",           type: "PDF", file: "" },
+            { title: "Memory Management",  type: "PDF", file: "" }
+        ]
+    },
+    {
+        icon: "🗄️", name: "DBMS", desc: "Database Management System",
+        topics: [
+            { title: "ER Model",           type: "PDF", file: "" },
+            { title: "Normalization",      type: "PDF", file: "" },
+            { title: "SQL Queries",        type: "PDF", file: "" },
+            { title: "Transactions",       type: "PDF", file: "" }
+        ]
+    }
+];
+
+/* ================= Code (iske niche badalne ki zarurat nahi) ================= */
+const grid = document.getElementById("subjectGrid");
+const overlay = document.getElementById("subOverlay");
+const subTopic = document.getElementById("subTopic");
+const subBtn = document.getElementById("subBtn");
+const finalDl = document.getElementById("finalDl");
+const subHint = document.getElementById("subHint");
+let timer = null;
+let currentTopic = null;
+
+function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+function render() {
+    grid.innerHTML = SUBJECTS.map((s, si) => `
+        <div class="subject-card" data-subject="${si}">
+            <button class="subject-head" aria-expanded="false">
+                <span class="subject-icon">${s.icon}</span>
+                <span class="subject-info">
+                    <h2>${esc(s.name)}</h2>
+                    <p>${esc(s.desc)} &bull; ${s.topics.length} topics</p>
+                </span>
+                <span class="subject-arrow">▼</span>
+            </button>
+            <ul class="topic-list">
+                ${s.topics.map((t, ti) => `
+                    <li class="topic-item" data-name="${esc((t.title + " " + s.name).toLowerCase())}">
+                        <span class="topic-name">${esc(t.title)}<span class="topic-meta">${esc(t.type)} &bull; Free</span></span>
+                        ${t.file
+                            ? `<button class="dl-btn" data-s="${si}" data-t="${ti}">⬇ Download</button>`
+                            : `<button class="dl-btn" disabled>Coming Soon</button>`}
+                    </li>`).join("")}
+            </ul>
+        </div>`).join("");
+}
+
+grid.addEventListener("click", e => {
+    const head = e.target.closest(".subject-head");
+    if (head) {
+        const card = head.parentElement;
+        const open = card.classList.toggle("open");
+        head.setAttribute("aria-expanded", open);
+        return;
+    }
+    const btn = e.target.closest(".dl-btn:not([disabled])");
+    if (btn) {
+        const s = SUBJECTS[btn.dataset.s];
+        openPopup(s, s.topics[btn.dataset.t]);
+    }
+});
+
+function openPopup(subject, topic) {
+    currentTopic = topic;
+    subTopic.textContent = subject.name + ": " + topic.title;
+    subBtn.href = YOUTUBE_CHANNEL;
+    subBtn.classList.remove("done");
+    subBtn.textContent = "▶ Subscribe on YouTube";
+    resetDownload("Subscribe button dabao, phir download unlock hoga.");
+    overlay.classList.add("show");
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: "notes_download_click", notes_topic: subject.name + " - " + topic.title });
+}
+
+function resetDownload(msg) {
+    clearInterval(timer);
+    finalDl.classList.remove("ready");
+    finalDl.setAttribute("aria-disabled", "true");
+    finalDl.removeAttribute("download");
+    finalDl.href = "#";
+    finalDl.textContent = "⬇ Download Notes";
+    subHint.textContent = msg;
+}
+
+subBtn.addEventListener("click", () => {
+    if (subBtn.classList.contains("done")) return;
+    subBtn.classList.add("done");
+    let left = UNLOCK_SECONDS;
+    subBtn.textContent = "✔ Channel khul gaya";
+    finalDl.textContent = "Unlocking in " + left + "s...";
+    subHint.textContent = "Channel me Subscribe dabao aur wapas aao 😊";
+    timer = setInterval(() => {
+        left--;
+        if (left > 0) {
+            finalDl.textContent = "Unlocking in " + left + "s...";
+        } else {
+            clearInterval(timer);
+            finalDl.classList.add("ready");
+            finalDl.setAttribute("aria-disabled", "false");
+            finalDl.href = currentTopic.file;
+            finalDl.setAttribute("download", "");
+            finalDl.textContent = "⬇ Download Notes";
+            subHint.textContent = "Thank you for subscribing! 💜";
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({ event: "notes_unlocked", notes_topic: currentTopic.title });
+        }
+    }, 1000);
+});
+
+finalDl.addEventListener("click", e => {
+    if (!finalDl.classList.contains("ready")) e.preventDefault();
+});
+
+function closePopup() {
+    overlay.classList.remove("show");
+    clearInterval(timer);
+}
+document.getElementById("subClose").addEventListener("click", closePopup);
+overlay.addEventListener("click", e => { if (e.target === overlay) closePopup(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") closePopup(); });
+
+/* Search */
+document.getElementById("notesSearch").addEventListener("input", e => {
+    const q = e.target.value.trim().toLowerCase();
+    let anyVisible = false;
+    document.querySelectorAll(".subject-card").forEach(card => {
+        let match = 0;
+        card.querySelectorAll(".topic-item").forEach(li => {
+            const show = !q || li.dataset.name.includes(q);
+            li.style.display = show ? "" : "none";
+            if (show) match++;
+        });
+        card.style.display = match ? "" : "none";
+        if (q && match) card.classList.add("open");
+        if (!q) card.classList.remove("open");
+        if (match) anyVisible = true;
+    });
+    document.getElementById("noResults").style.display = anyVisible ? "none" : "block";
+});
+
+render();
+</script>
+</body>
+</html>

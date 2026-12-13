@@ -10,10 +10,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Free CSE Notes: DSA, OS, DBMS PDF Download | Tech Paridhi's Hub</title>
+    <title>Free CSE Notes PDF Download: DSA, OS, DBMS | Tech Paridhi's Hub</title>
     <link rel="canonical" href="https://tech-paridhis-hub.vercel.app/notes.html"/>
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta name="description" content="Download free CSE notes for DSA, OS, DBMS and more. Simple, exam-ready PDF notes for Tier-3 engineering students by Tech Paridhi's Hub.">
+    <meta name="description" content="Download free B.Tech CSE handwritten & exam-ready notes PDF for DSA, Operating System, DBMS. Simple last-minute semester exam notes for Tier-3 engineering students.">
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
 
@@ -323,18 +323,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </nav>
 
     <header class="notes-hero">
-        <div class="badge">📚 Free Exam-Ready Notes</div>
-        <h1>Kal paper hai? <br><span>Notes yahan hain!</span></h1>
-        <p>Simple language me banaye hue CSE notes: DSA, OS, DBMS aur bahut kuch. Subject chuno, topic dhundo aur download karo.</p>
+    <div class="badge">📚 Free B.Tech CSE Notes PDF</div>
+    <h1>Exam Tomorrow? <br><span>Get Your Notes Here!</span></h1>
+    <p>Clear, exam-ready CSE notes PDF covering DSA, Operating System, DBMS, Computer Networks, and COA. Pick a subject, find your topic, and download for free.</p>
 
-        <div class="notes-steps">
-            <span>1️⃣ Subject chuno</span>
-            <span>2️⃣ Channel subscribe karo</span>
-            <span>3️⃣ Notes download karo</span>
-        </div>
+    <div class="notes-steps">
+        <span>1️⃣ Choose a Subject</span>
+        <span>2️⃣ Subscribe to the Channel</span>
+        <span>3️⃣ Download PDF Notes</span>
+    </div>
 
-        <input type="search" id="notesSearch" class="notes-search" placeholder="🔍 Topic ya subject search karo (jaise Arrays, Normalization)" aria-label="Search notes">
-    </header>
+    <input type="search" id="notesSearch" class="notes-search" placeholder="🔍 Search by topic or subject (e.g., Arrays, Normalization, Deadlock, OSI)" aria-label="Search notes">
+</header>
 
     <main class="notes-wrap">
         <div class="subject-grid" id="subjectGrid"></div>
@@ -344,6 +344,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <blockquote>"Raat ko khud ko budhu banane se acha hai, abhi notes download kar lo." 😌</blockquote>
         </div>
     </main>
+    <section style="margin-top: 45px; padding: 28px; background: #1e1132; border: 1px solid rgba(168, 85, 247, 0.2); border-radius: 20px;">
+    <h2 style="font-size: 1.4rem; margin-bottom: 12px;">What You Get in These Free CSE Notes PDFs</h2>
+    <p style="color: #cbd5e1; font-size: 0.96rem; line-height: 1.7; margin-bottom: 14px;">
+        These notes are designed for <strong>Tier-3 B.Tech CSE and IT students</strong> preparing for semester exams, lab vivas, and technical interviews. Every PDF focuses on clear definitions, diagrams, key examples, and quick revision points without unnecessary fluff.
+    </p>
+    <p style="color: var(--text-dim); font-size: 0.9rem;">
+        <strong>Subjects Covered:</strong> Data Structures &amp; Algorithms (DSA), Operating System (OS), Database Management System (DBMS), Computer Networks (CN), and Computer Organization &amp; Architecture (COA).
+    </p>
+</section>
 
     <!-- Subscribe popup -->
     <div class="sub-overlay" id="subOverlay" role="dialog" aria-modal="true" aria-labelledby="subTitle">
@@ -414,33 +423,59 @@ const UNLOCK_SECONDS = 8;
 
 const SUBJECTS = [
     {
-        icon: "🧮", name: "DSA", desc: "Data Structures & Algorithms",
+        icon: "🧮",
+        name: "DSA",
+        desc: "Data Structures & Algorithms notes PDF for exams and coding interviews",
         topics: [
-            { title: "Arrays & Strings",   type: "PDF", file: "notes/dsa-arrays.pdf" },
-            { title: "Linked List",        type: "PDF", file: "" },
-            { title: "Stack & Queue",      type: "PDF", file: "" },
-            { title: "Trees",              type: "PDF", file: "" },
-            { title: "Graphs",             type: "PDF", file: "" },
+            { title: "Arrays & Strings",    type: "PDF", file: "notes/dsa-arrays.pdf" },
+            { title: "Linked List",         type: "PDF", file: "" },
+            { title: "Stack & Queue",       type: "PDF", file: "" },
+            { title: "Trees",               type: "PDF", file: "" },
+            { title: "Graphs",              type: "PDF", file: "" },
             { title: "Dynamic Programming", type: "PDF", file: "" }
         ]
     },
     {
-        icon: "🖥️", name: "Operating System", desc: "OS concepts for exams & interviews",
+        icon: "🖥️",
+        name: "Operating System",
+        desc: "OS notes PDF for semester exams, viva prep, and core concepts",
         topics: [
             { title: "Introduction to Operating System", type: "PDF", file: "notes/os-introduction.pdf" },
-            { title: "Process & Threads",  type: "PDF", file: "notes/c:\Users\Dell\Downloads\os-notes\Types of Operating System — Batch Operating System.pdf" },
-            { title: "CPU Scheduling",     type: "PDF", file: "" },
-            { title: "Deadlock",           type: "PDF", file: "" },
-            { title: "Memory Management",  type: "PDF", file: "" }
+            { title: "Process & Threads",              type: "PDF", file: "" },
+            { title: "CPU Scheduling Algorithms",      type: "PDF", file: "" },
+            { title: "Deadlock & Banker's Algorithm",  type: "PDF", file: "" },
+            { title: "Memory Management & Paging",     type: "PDF", file: "" }
         ]
     },
     {
-        icon: "🗄️", name: "DBMS", desc: "Database Management System",
+        icon: "🗄️",
+        name: "DBMS",
+        desc: "Database Management System notes and SQL reference PDFs",
         topics: [
-            { title: "ER Model",           type: "PDF", file: "" },
-            { title: "Normalization",      type: "PDF", file: "" },
-            { title: "SQL Queries",        type: "PDF", file: "" },
-            { title: "Transactions",       type: "PDF", file: "" }
+            { title: "ER Model & Keys",        type: "PDF", file: "" },
+            { title: "Normalization (1NF–BCNF)", type: "PDF", file: "" },
+            { title: "SQL Queries Cheat Sheet",  type: "PDF", file: "" },
+            { title: "Transactions & ACID",      type: "PDF", file: "" }
+        ]
+    },
+    {
+        icon: "🌐",
+        name: "Computer Networks",
+        desc: "CN notes PDF covering OSI, TCP/IP, routing, and core protocols",
+        topics: [
+            { title: "OSI & TCP/IP Reference Model", type: "PDF", file: "" },
+            { title: "IP Addressing & Subnetting",   type: "PDF", file: "" },
+            { title: "Transport Layer (TCP vs UDP)", type: "PDF", file: "" }
+        ]
+    },
+    {
+        icon: "⚙️",
+        name: "COA",
+        desc: "Computer Organization & Architecture exam-ready notes PDF",
+        topics: [
+            { title: "Number System & Logic Gates", type: "PDF", file: "" },
+            { title: "Instruction Cycle & Addressing Modes", type: "PDF", file: "" },
+            { title: "Cache & Virtual Memory",      type: "PDF", file: "" }
         ]
     }
 ];
